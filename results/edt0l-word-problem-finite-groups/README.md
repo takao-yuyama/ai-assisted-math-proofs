@@ -17,16 +17,16 @@ Let $X$ be an alphabet and let $\operatorname{ev}:X^*\to G$ be a surjective
 monoid homomorphism. The *word problem* for this generating alphabet is
 defined as
 
-$$
+```math
 \{w\in X^* : \operatorname{ev}(w)=1_G\}.
-$$
+```
 
 **Definition ([`Edt0lWordProblem.IsEDT0L`](Edt0lWordProblem/Definitions.lean#L54)).**
 Let $X$ be a finite terminal alphabet, $V$ a disjoint finite nonterminal
 alphabet, and $I\in V$ a start symbol. A *table* is defined as a monoid
-endomorphism of $(X\cup V)^*$ that fixes each letter of $X$. An *EDT0L
+endomorphism of $`(X\cup V)^*`$ that fixes each letter of $`X`$. An *EDT0L
 language* is defined by a finite set of tables and consists of the words
-in $X^*$ obtained from $I$ by applying finite sequences of those tables
+in $`X^*`$ obtained from $`I`$ by applying finite sequences of those tables
 [2, Definition 3.1]. [`Edt0lWordProblem.System`](Edt0lWordProblem/Definitions.lean#L14)
 
 **Definition ([`Edt0lWordProblem.HasEDT0LWordProblem`](Edt0lWordProblem/Definitions.lean#L65)).**

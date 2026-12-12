@@ -15,9 +15,9 @@ is the two-generator group defined below.
 [`NilpotentRegister.E.nilpotencyClass_eq_three`](NilpotentRegister/Register.lean#L199)
 
 **Theorem 2 ([`NilpotentRegister.unitriangular_five_exists_blindGroupAutomaton_iff_isRecursivelyEnumerable`](NilpotentRegister/PairedSimulation.lean#L296)).**
-$\mathcal L_\Sigma(\mathrm{UT}_5(\mathbb Z))=\mathrm{RE}_\Sigma$.
-There exists a three-generator subgroup $G_5\le\mathrm{UT}_5(\mathbb Z)$ of
-nilpotency class $3$ with $\mathcal L_\Sigma(G_5)=\mathrm{RE}_\Sigma$.
+$`\mathcal L_\Sigma(\mathrm{UT}_5(\mathbb Z))=\mathrm{RE}_\Sigma`$.
+There exists a three-generator subgroup $`G_5\le\mathrm{UT}_5(\mathbb Z)`$ of
+nilpotency class $`3`$ with $`\mathcal L_\Sigma(G_5)=\mathrm{RE}_\Sigma`$.
 [`NilpotentRegister.exists_three_generator_subgroup_unitriangular_five`](NilpotentRegister/Consequences.lean#L22)
 
 **Theorem 3 ([`NilpotentRegister.prod_exists_blindGroupAutomaton_iff_isRecursivelyEnumerable`](NilpotentRegister/Consequences.lean#L33)).**
@@ -33,7 +33,7 @@ of $H$. [Yuyama, §5, Question 2](https://t-yuyama.jp/pdfs/Groups-Whose-Word-Pro
 ## Definitions
 
 **Definition ([`NilpotentRegister.BlindGroupAutomaton`](NilpotentRegister/BlindGroupAutomaton.lean#L11)).**
-A *blind group automaton over $G$* is defined as a nondeterministic finite
+A *blind group automaton* over $`G`$ is defined as a nondeterministic finite
 automaton with a register that starts at the identity of $G$. Each transition
 reads one letter or $\varepsilon$ and right-multiplies the register by a fixed
 group element.
@@ -88,7 +88,7 @@ Kambites identifies the languages accepted by automata over a fixed finitely
 generated group as the rational transductions of its word problem
 [1, Proposition 2].
 
-- **Trivial and finite groups.** $\mathcal L(\{1\})=\mathrm{REG}$. For any finite
+- **Trivial and finite groups.** $`\mathcal L(\{1\})=\mathrm{REG}`$. For any finite
   $G$, the register value can be stored in the finite control, so
   $\mathcal L(G)=\mathrm{REG}$ [6, Proposition 2] [7, Fact 3.1].
 - **$\mathbb Z$.** $\mathcal L(\mathbb Z)$ consists of the blind one-counter
@@ -117,7 +117,7 @@ generated group as the rational transductions of its word problem
   For $d\ge4$, $\mathcal L(\mathrm{SL}_d(\mathbb Z))=\mathrm{RE}$
   [7, Theorems 3.7, 3.8, and 3.15].
 - **The integer Heisenberg group $\mathrm{UT}_3(\mathbb Z)$.** Its automata can
-  recognize the non-context-free language $\{x^p y^q z^{pq}\mid p,q\ge0\}$
+  recognize the non-context-free language $`\{x^p y^q z^{pq}\mid p,q\ge0\}`$
   [7, §3.2]. Rational subset membership is decidable in this group, so every
   accepted language is decidable [8, Theorem 3.9].
 - **A fixed $\mathrm{UT}_d(\mathbb Z)$.** For some $d$, this group has a fixed
@@ -126,7 +126,7 @@ generated group as the rational transductions of its word problem
   $\mathcal L(\mathrm{UT}_d(\mathbb Z))$ [9, Theorem 5.2].
 
 Zetzsche shows that the shuffle of two copies of the language
-$C=(\{a^n b^n\mid n\ge 0\}\{\#\})^*$, over disjoint alphabets, generates all
+$`C=(\{a^n b^n\mid n\ge 0\}\{\#\})^*`$, over disjoint alphabets, generates all
 recursively enumerable languages under rational transductions [2, Lemma 4.1].
 
 For abelian $G$, Yuyama proves that if a $G$-automaton recognizes the word

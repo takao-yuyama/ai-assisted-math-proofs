@@ -5,33 +5,33 @@ This is an AI-assisted result. [About this repository](../../README.md)
 ## Theorems
 
 **Theorem ([`RationalSeriesSupports.rationalSupports_rat_ssubset_real`](RationalSeriesSupports/Main.lean#L34)).**
-Let $A = \{0,1\}$ be the binary alphabet. Then
+Let $`A = \{0,1\}`$ be the binary alphabet. Then
 
-$$
+```math
 \{\operatorname{supp}(S) \mid S \in \mathbb{Q}\operatorname{Rat}(A^*)\}
 \subsetneq
 \{\operatorname{supp}(S) \mid S \in \mathbb{R}\operatorname{Rat}(A^*)\}.
-$$
+```
 
 ## Definitions
 
 Let $A$ be a finite alphabet and $K$ a field. A *formal power series* over
 $A$ with coefficients in $K$ is defined as a function $S\colon A^*\to K$.
-We write $K\langle\!\langle A\rangle\!\rangle$ for the set of all such series.
+We write $`K\langle\!\langle A\rangle\!\rangle`$ for the set of all such series.
 
 **Definition ([`RationalSeriesSupports.support`](RationalSeriesSupports/Base.lean#L18)).**
-For $S\in K\langle\!\langle A\rangle\!\rangle$, the *support* of $S$ is defined by
+For $`S\in K\langle\!\langle A\rangle\!\rangle`$, the *support* of $S$ is defined by
 
-$$
+```math
 \operatorname{supp}(S)=\{w\in A^* : S(w)\ne 0\}.
-$$
+```
 
 **Definition ([`RationalSeriesSupports.IsRational`](RationalSeriesSupports/Base.lean#L13)).**
-A series $S\in K\langle\!\langle A\rangle\!\rangle$ is defined to be *$K$-rational*
+A series $`S\in K\langle\!\langle A\rangle\!\rangle`$ is defined to be $`K`$-*rational*
 if it admits a finite-dimensional linear representation $S(w)=\lambda\mu(w)\gamma$,
-where $\mu$ is a monoid homomorphism from $A^*$ to the multiplicative monoid of
+where $`\mu`$ is a monoid homomorphism from $`A^*`$ to the multiplicative monoid of
 square matrices over $K$ and $\lambda,\gamma$ are a row and a column vector of
-the corresponding dimension. We write $K\operatorname{Rat}(A^*)$ for the
+the corresponding dimension. We write $`K\operatorname{Rat}(A^*)`$ for the
 set of all such series. The equivalence of this characterization with rational
 expressions is Schützenberger's theorem [2, Chapter 1].
 
