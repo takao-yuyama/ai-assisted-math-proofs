@@ -1,0 +1,11 @@
+import NilpotentRegister
+
+#print axioms NilpotentRegister.E.map_toUnits
+#print axioms NilpotentRegister.E.equivMatrixGroup
+#print axioms NilpotentRegister.E.nilpotencyClass_eq_three
+#print axioms NilpotentRegister.E.exists_blindGroupAutomaton_iff_isRecursivelyEnumerable
+#print axioms NilpotentRegister.exists_finitelyGenerated_nilpotent_group_of_class_three
+#print axioms NilpotentRegister.unitriangular_five_exists_blindGroupAutomaton_iff_isRecursivelyEnumerable
+#print axioms NilpotentRegister.exists_three_generator_subgroup_unitriangular_five
+#print axioms NilpotentRegister.prod_exists_blindGroupAutomaton_iff_isRecursivelyEnumerable
+#print axioms NilpotentRegister.wordProblem_counterexample

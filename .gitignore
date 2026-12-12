@@ -1,0 +1,18 @@
+# Lean and Lake build artifacts
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ilean.*
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.xdv
+
+# macOS
+.DS_Store

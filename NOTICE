@@ -1,0 +1,12 @@
+Third-party notices
+
+results/edt0l-word-problem-finite-groups/Edt0lWordProblem/GrowthFunction.lean
+
+Adapted from Formal Conjectures.
+Copyright 2026 The Formal Conjectures Authors.
+
+results/edt0l-word-problem-finite-groups/Edt0lWordProblem/Gromov.lean
+
+Adapted from Ali Uyar's proof in Left to Solve's open-math-agents, PR #45153.
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+Upstream revision: da2283dc5c091b1bbcab9e6145d4e20dc5907db3 (Apache-2.0).

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CesaroCFL.Comparator.exists_isContextFree_and_not_hasCesaroDensity",
+    "CesaroCFL.Comparator.exists_isContextFree_liminf_eq_zero_and_limsup_eq_one",
+    "CesaroCFL.Comparator.exists_isContextFree_and_not_hasCesaroDensity_binary",
+    "CesaroCFL.Comparator.exists_isContextFree_liminf_eq_zero_and_limsup_eq_one_binary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

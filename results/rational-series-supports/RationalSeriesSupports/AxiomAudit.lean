@@ -1,0 +1,3 @@
+import RationalSeriesSupports
+
+#print axioms RationalSeriesSupports.rationalSupports_rat_ssubset_real

@@ -1,0 +1,8 @@
+import Edt0lWordProblem
+
+#check Edt0lWordProblem.finite_iff_hasEDT0LWordProblem
+
+#print axioms Edt0lWordProblem.finite_iff_hasEDT0LWordProblem
+#print axioms Edt0lWordProblem.HasEDT0LWordProblem.hasPolynomialExchange
+#print axioms Edt0lWordProblem.HasEDT0LWordProblem.isMulTorsion
+#print axioms Edt0lWordProblem.hasPolynomialGrowth_iff_isVirtuallyNilpotent
