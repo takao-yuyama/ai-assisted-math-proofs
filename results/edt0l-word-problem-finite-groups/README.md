@@ -13,12 +13,12 @@ Let $G$ be a finitely generated group. Then the following are equivalent.
 ## Definitions
 
 **Definition ([`Edt0lWordProblem.wordProblem`](Edt0lWordProblem/Definitions.lean#L58)).**
-Let $X$ be an alphabet and let $\operatorname{ev}:X^*\to G$ be a surjective
+Let $X$ be an alphabet and let $\mathrm{ev}:X^*\to G$ be a surjective
 monoid homomorphism. The *word problem* for this generating alphabet is
 defined as
 
 ```math
-\{w\in X^* : \operatorname{ev}(w)=1_G\}.
+\{w\in X^* : \mathrm{ev}(w)=1_G\}.
 ```
 
 **Definition ([`Edt0lWordProblem.IsEDT0L`](Edt0lWordProblem/Definitions.lean#L54)).**
@@ -32,8 +32,8 @@ in $`X^*`$ obtained from $`I`$ by applying finite sequences of those tables
 **Definition ([`Edt0lWordProblem.HasEDT0LWordProblem`](Edt0lWordProblem/Definitions.lean#L65)).**
 Let $G$ be a group. We say that $G$ *has an EDT0L word problem* if there exist
 a finite alphabet $X$ and a surjective monoid homomorphism
-$\operatorname{ev}:X^*\to G$ such that the word problem for
-$\operatorname{ev}$ is an EDT0L language.
+$\mathrm{ev}:X^*\to G$ such that the word problem for
+$\mathrm{ev}$ is an EDT0L language.
 
 ## Background
 
