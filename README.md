@@ -13,6 +13,7 @@ proofs, and records their verification status.
 - [Nilpotent group automata are Turing complete](results/nilpotent-group-automata-are-turing-complete/README.md)
 - [Groups with an EDT0L word problem are finite](results/edt0l-word-problem-finite-groups/README.md)
 - [A solution to the Salomaa–Soittola support problem](results/rational-series-supports/README.md)
+- [MIX is not an indexed language](results/marsh-conjecture/README.md)
 
 ## License
 
