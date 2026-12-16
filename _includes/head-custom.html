@@ -4,12 +4,32 @@
       inlineMath: [['$', '$'], ['\\(', '\\)']],
       displayMath: [['$$', '$$'], ['\\[', '\\]']],
       processEscapes: true
+    },
+    startup: {
+      pageReady() {
+        for (const code of document.querySelectorAll('code')) {
+          const before = code.previousSibling;
+          const after = code.nextSibling;
+          if (code.closest('pre') ||
+              !(before instanceof Text) || !before.data.endsWith('$') ||
+              !(after instanceof Text) || !after.data.startsWith('$')) {
+            continue;
+          }
+          before.data = before.data.slice(0, -1);
+          after.data = after.data.slice(1);
+          code.replaceWith('\\(' + code.textContent + '\\)');
+        }
+
+        for (const code of document.querySelectorAll('pre > code.language-math')) {
+          const block = document.createElement('div');
+          block.textContent = '\\[' + code.textContent.trim() + '\\]';
+          code.parentElement.replaceWith(block);
+        }
+
+        return MathJax.startup.defaultPageReady();
+      }
     }
   };
 </script>
-
-<script
-  id="MathJax-script"
-  async
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
-</script>
+<script id="MathJax-script" defer
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
