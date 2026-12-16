@@ -1,0 +1,4 @@
+import WellNestedWordProblem
+
+#check WellNestedWordProblem.hasWellNestedWordProblem_iff_exists_finiteIndex_and_isFreeGroup
+#print axioms WellNestedWordProblem.hasWellNestedWordProblem_iff_exists_finiteIndex_and_isFreeGroup

@@ -1,0 +1,31 @@
+name = "treeAdjoiningWordProblem"
+version = "0.1.0"
+defaultTargets = ["TreeAdjoiningWordProblem"]
+
+[[require]]
+name = "treeAdjoiningLanguages"
+path = "../../libraries/tree-adjoining-languages"
+
+[[require]]
+name = "mullerSchupp"
+path = "../../libraries/muller-schupp"
+
+[[lean_lib]]
+name = "TreeAdjoiningWordProblem"
+srcDir = "Lean"
+# Keep the original import names of the transitive source dependencies.
+globs = [
+  "ElementaryTAGStepComplete",
+  "ElementaryTAGStepCore",
+  "ElementaryTAGStepSound",
+  "ElementaryTAGSteps",
+  "PureCFGBounds",
+  "PureCFGCore",
+  "PureCFGInput",
+  "PureCFGProof",
+  "PureTAGClassification",
+  "TALSequentialClassification",
+  "TreeAdjoiningWordProblem",
+  "TreeAdjoiningWordProblem.Definitions",
+  "TreeAdjoiningWordProblem.Main",
+]

@@ -1,0 +1,3 @@
+import MullerSchuppWords
+
+#print axioms MullerSchupp.isVirtuallyFree_of_isContextFree

@@ -14,6 +14,21 @@ proofs, and records their verification status.
 - [Groups with an EDT0L word problem are finite](results/edt0l-word-problem-finite-groups/README.md)
 - [A solution to the Salomaa–Soittola support problem](results/rational-series-supports/README.md)
 - [MIX is not an indexed language](results/marsh-conjecture/README.md)
+- [Groups with a tree-adjoining word problem are virtually free](results/tree-adjoining-word-problem/README.md)
+- [Groups with a well-nested multiple context-free word problem are virtually free](results/well-nested-word-problem/README.md)
+
+## Shared Lean libraries
+
+- [Well-nested multiple context-free grammars](libraries/well-nested-mcfg/README.md)
+- [Polynomial growth of groups](libraries/polynomial-growth/README.md)
+- [Tree-adjoining languages](libraries/tree-adjoining-languages/README.md)
+- [Muller-Schupp implication](libraries/muller-schupp/README.md)
+- [Grushko rank additivity](libraries/grushko-rank/README.md)
+- [Invariant graph coloring](libraries/invariant-graph-coloring/README.md)
+
+Run each result's build commands from its directory in a checkout of this
+repository. The result packages resolve their shared dependencies under
+`libraries/` by relative paths.
 
 ## License
 

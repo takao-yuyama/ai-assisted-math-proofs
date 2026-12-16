@@ -1,0 +1,20 @@
+Third-party notices
+
+PolynomialGrowth/Basic.lean
+
+Adapted from Google DeepMind's Formal Conjectures.
+Copyright 2026 The Formal Conjectures Authors.
+https://github.com/google-deepmind/formal-conjectures/tree/3c015386985e74819d9e30929dda3ed181f2d08e
+The growth definitions in the earlier EDT0L port came from revision
+9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+Apache-2.0. See LICENSE.
+
+PolynomialGrowth/Gromov.lean
+
+Adapted from Ali Uyar's proof in Left to Solve's open-math-agents, PR #45153.
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+https://github.com/lefttosolve2/open-math-agents/pull/45153
+Source file at revision bdd399ae9a0f63504cc1d82c6154ea4a1460efb3.
+https://github.com/lefttosolve2/open-math-agents/blob/bdd399ae9a0f63504cc1d82c6154ea4a1460efb3/proofs/GromovPolynomialGrowth.GromovPolynomialGrowthTheorem.lean
+Apache-2.0. See LICENSE and the upstream NOTICE.
+https://github.com/lefttosolve2/open-math-agents/blob/bdd399ae9a0f63504cc1d82c6154ea4a1460efb3/NOTICE

@@ -1,0 +1,23 @@
+Third-party notices
+
+See ../../libraries/polynomial-growth/NOTICE for the attributions of the
+shared growth definitions and proof of Gromov's theorem.
+
+See ../../libraries/grushko-rank/NOTICE for the attributions of the
+shared Grushko rank-additivity formalization.
+
+Lean/WNExternalOpenAIPolyhedron.lean
+Lean/WNPolyhedronEdgeLifts.lean
+
+Adapted from the finite polyhedron and covering-space Lean code in OpenAI math.
+https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Geometry/HyperbolicGroups
+Apache-2.0. See licenses/LICENSE-OpenAI-Math.
+
+Lean/WNExternalTauFiniteClosure.lean
+Lean/WNBassStabilizerGeneration.lean
+Lean/WNBassFiniteVertexStabilizers.lean
+
+Adapted from Tau Ceti's group finiteness and tree action proofs.
+Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
+https://github.com/TauCetiProject/TauCeti/tree/2843bb3f0450e701334fe1dddc734c847d207883
+Apache-2.0. See licenses/LICENSE-TauCeti.

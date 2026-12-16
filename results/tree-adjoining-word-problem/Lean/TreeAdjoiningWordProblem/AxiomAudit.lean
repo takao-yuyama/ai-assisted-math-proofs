@@ -1,0 +1,5 @@
+import TreeAdjoiningWordProblem
+
+#check TreeAdjoiningWordProblem.isPureTAL_wordProblem_iff_isVirtuallyFree
+#print axioms TreeAdjoiningWordProblem.isPureTAL_wordProblem_iff_isVirtuallyFree
+#print axioms TreeAdjoiningWordProblem.SequentialClassification.isSequentialTAL_iff_isVirtuallyFree

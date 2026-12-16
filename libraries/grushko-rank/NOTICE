@@ -1,0 +1,7 @@
+Third-party notices
+
+Lean/GrushkoRank/*.lean
+
+Adapted from the MarshallHallTheorem repository's Grushko modules.
+https://github.com/Arthur742Ramos/MarshallHallTheorem/tree/99f419644cebf61a5f78eac334fcc1f19b0ccc73
+Apache-2.0. See LICENSE.

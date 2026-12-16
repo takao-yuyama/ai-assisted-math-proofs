@@ -10,3 +10,12 @@ results/edt0l-word-problem-finite-groups/Edt0lWordProblem/Gromov.lean
 Adapted from Ali Uyar's proof in Left to Solve's open-math-agents, PR #45153.
 Copyright 2026 Guillaume Baud and the Left to Solve contributors.
 Upstream revision: da2283dc5c091b1bbcab9e6145d4e20dc5907db3 (Apache-2.0).
+
+See libraries/polynomial-growth/NOTICE for the attributions of the shared
+growth definitions and the proof of Gromov's theorem.
+
+See libraries/grushko-rank/NOTICE for the attributions of the Grushko
+rank-additivity formalization.
+
+See results/well-nested-word-problem/NOTICE for that project's third-party
+attributions.

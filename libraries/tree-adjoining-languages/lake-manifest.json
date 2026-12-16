@@ -1,0 +1,13 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "mullerSchupp",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "../muller-schupp",
+   "configFile": "lakefile.toml"}],
+ "name": "treeAdjoiningLanguages",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
