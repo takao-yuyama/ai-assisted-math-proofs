@@ -41,10 +41,11 @@ with its own prescribed index prefix. An index production consumes the
 specified top index and copies the remaining stack to each new nonterminal.
 
 **Definition ([`Marsh.Aho1968.Generates`](Marsh/Aho1968.lean#L68)).**
-Let $G$ be an indexed grammar. Its *generated language* $L(G)$ is defined as
-the set of terminal words obtained by finitely many production steps from
-the start symbol with an empty index stack. Each step rewrites one
-nonterminal occurrence.
+Let $G$ be an indexed grammar. A terminal word is defined to be *generated
+from a nonterminal and index stack* if finitely many production steps
+derive it starting there. Each step rewrites one nonterminal occurrence.
+The *generated language* $L(G)$ is the set of words generated from the
+start symbol with an empty index stack.
 
 **Definition ([`Marsh.O2Reduction.wordProblem`](Marsh/O2Reduction.lean#L33)).**
 Let $x$ and $y$ denote the standard basis vectors of $`\mathbb{Z}^2`$ and
@@ -56,10 +57,11 @@ O_2=\{w\in\{x,\bar x,y,\bar y\}^*\mid
 |w|_x=|w|_{\bar x},\quad |w|_y=|w|_{\bar y}\}.
 ```
 
-**Definition ([`Marsh.MCFG.IsWellNestedMCFL`](Marsh/WellNested/Grammar.lean#L84)).**
-Let a multiple context-free grammar assign a positive tuple arity to each
-nonterminal and start with a nonterminal of arity one. The *dimension* of the
-grammar is defined as the largest of these arities [1, Section 2.3].
+**Definition ([`WellNestedMCFG.IsWellNestedMCFL`](../../libraries/well-nested-mcfg/WellNestedMCFG/Grammar.lean#L88)).**
+Let a multiple context-free grammar assign each nonterminal a positive
+*dimension*, the length of its tuples. The start nonterminal has dimension
+one. The *dimension* of the grammar is defined as the maximum of its
+nonterminal dimensions [1, Section 2.3].
 A rule is defined to be *well-nested* if each child's components occur exactly
 once and in order across the head tuple, with no subsequence of four
 components whose child indices are $i,j,i,j$ for distinct $i$ and $j$.
@@ -95,7 +97,7 @@ outside the well-nested class [7]. Every well-nested multiple context-free
 language is indexed [8]. The Lean proof compiles a well-nested MCFG of any
 dimension into an equivalent finite indexed grammar in binary push/pop form,
 which gives the last two corollaries.
-[Grammar conversion](Marsh/WellNested/IndexedSimulation.lean#L144)
+[Grammar conversion](Marsh/WellNested/IndexedSimulation.lean#L146)
 
 ## References
 
@@ -125,7 +127,8 @@ which gives the last two corollaries.
 
 ## Verification
 
-Run from this directory with [Elan](https://github.com/leanprover/elan) installed.
+Run from this directory in a checkout of the repository with
+[Elan](https://github.com/leanprover/elan) installed.
 
 ```sh
 lake exe cache get

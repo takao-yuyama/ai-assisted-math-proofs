@@ -6,6 +6,8 @@ a call to that child. -/
 
 namespace Marsh.MCFG
 
+open WellNestedMCFG
+
 variable {α N : Type*}
 
 /-- The complete block of a child, starting at component `j`. -/

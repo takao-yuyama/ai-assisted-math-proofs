@@ -5,6 +5,8 @@ All occurrences of a body nonterminal are compiled as one call. -/
 
 namespace Marsh.MCFG
 
+open WellNestedMCFG
+
 variable {α N : Type*}
 
 private def symbolToken : Symbol α → Token α N

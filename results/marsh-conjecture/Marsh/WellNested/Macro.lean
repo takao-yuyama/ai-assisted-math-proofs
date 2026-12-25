@@ -1,9 +1,11 @@
-import Marsh.WellNested.NestedOrder
+import Marsh.WellNested.Grammar
 
 /-! A macro call interposes its arguments between the components of a tuple.
 The argument terms are evaluated in the caller's environment. -/
 
 namespace Marsh.MCFG
+
+open WellNestedMCFG
 
 variable {α N : Type*}
 

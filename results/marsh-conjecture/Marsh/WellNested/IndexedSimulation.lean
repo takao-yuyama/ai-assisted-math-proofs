@@ -8,6 +8,8 @@ serves for nonterminals and stack symbols. -/
 
 namespace Marsh.MCFG
 
+open WellNestedMCFG
+
 open Set
 
 variable {α N : Type*} {G : Grammar α N}
@@ -146,7 +148,7 @@ theorem Grammar.exists_normalized_indexed_grammar (G : Grammar α N) (hwn : G.We
       (R : ReturnReplay.Grammar s s α),
       (∀ b w, R (.finish b w) → w.length ≤ 1) ∧
       ∀ w, ReturnReplay.Derives R a [] w ↔ w ∈ G.language := by
-  let C := G.compile hwn
+  let C := Grammar.compile G hwn
   obtain ⟨s, finite, rootMem, programs, closed⟩ := C.exists_finite_states
   let a : s := ⟨Expr.call G.start [], rootMem⟩
   refine ⟨s, finite, a, C.finiteRules s, ?_, fun w => ⟨?_, ?_⟩⟩

@@ -5,6 +5,8 @@ one complete child block at a time. -/
 
 namespace Marsh.MCFG
 
+open WellNestedMCFG
+
 variable {α N : Type*}
 
 @[simp] theorem layoutVars_cons_expr (e : Expr α N) (xs : Layout α N) :

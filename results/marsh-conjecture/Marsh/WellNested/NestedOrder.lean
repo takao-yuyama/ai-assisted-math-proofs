@@ -5,6 +5,8 @@ import Mathlib.Data.List.Pairwise
 
 namespace Marsh.MCFG
 
+open WellNestedMCFG
+
 def NoAlternation {α : Type*} (xs : List α) : Prop :=
   ∀ a b, a ≠ b → ¬ [a, b, a, b].Sublist xs
 

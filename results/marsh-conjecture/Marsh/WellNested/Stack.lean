@@ -7,6 +7,8 @@ corresponding argument expression. Concatenation copies the stack. -/
 
 namespace Marsh.MCFG
 
+open WellNestedMCFG
+
 variable {α N : Type*}
 
 /-- Macro programs for the productions of a particular MCFG. -/
@@ -38,7 +40,7 @@ abbrev Compiled.Runs (C : Compiled G) := ReturnReplay.Derives C.Rules
 calling environment. -/
 def Grammar.parameters (G : Grammar α N) : List (Expr α N) → Parameters α
   | .call _ args :: stack => fun i w =>
-      ∃ e, args[i]? = some e ∧ Evaluates (G.parameters stack) G.Derives e w
+      ∃ e, args[i]? = some e ∧ Evaluates (Grammar.parameters G stack) G.Derives e w
   | _ => fun _ _ => False
 
 private theorem forall₂_range_iff {P : Parameters α} {d : ℕ} {ws : Tuple α} :
@@ -55,7 +57,7 @@ private theorem forall₂_range_iff {P : Parameters α} {d : ℕ} {ws : Tuple α
 variable {C : Compiled G}
 
 theorem Compiled.sound {e : Expr α N} {stack : List (Expr α N)} {w : Word α}
-    (h : C.Runs e stack w) : Evaluates (G.parameters stack) G.Derives e w := by
+    (h : C.Runs e stack w) : Evaluates (Grammar.parameters G stack) G.Derives e w := by
   induction h with
   | finish rule => cases rule <;> constructor
   | pass rule => cases rule
@@ -77,7 +79,7 @@ theorem Compiled.sound {e : Expr α N} {stack : List (Expr α N)} {w : Word α}
       intro i hie hiw
       obtain ⟨e, get, he⟩ := hw i hiw
       rw [getElem?_pos es i hie] at get
-      change Evaluates (G.parameters _) G.Derives es[i] ws[i]
+      change Evaluates (Grammar.parameters G _) G.Derives es[i] ws[i]
       rw [Option.some.inj get]
       exact he
 
