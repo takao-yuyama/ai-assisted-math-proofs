@@ -1,0 +1,23 @@
+name = "mcflwn"
+version = "0.1.0"
+defaultTargets = ["Mcflwn"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.1"
+
+[[require]]
+name = "wellNestedMCFG"
+path = "../../libraries/well-nested-mcfg"
+
+[[require]]
+name = "marshConjecture"
+path = "../marsh-conjecture"
+
+[[require]]
+name = "edt0lWordProblem"
+path = "../edt0l-word-problem-finite-groups"
+
+[[lean_lib]]
+name = "Mcflwn"

@@ -1,0 +1,13 @@
+import Mcflwn.Main
+
+#print axioms Mcflwn.isMCFL_and_isIndexed_of_isWellNestedMCFL
+#print axioms Mcflwn.IsEDT0L.isIndexed
+#print axioms Mcflwn.treeLanguage_sdiff_errorLanguage
+#print axioms Mcflwn.baseLanguage_eq_perfectLanguage_union_errorLanguage
+#print axioms Mcflwn.isMCFLOfFanout_two_copyLanguage
+#print axioms Mcflwn.isEDT0L_copyLanguage
+#print axioms Mcflwn.isIndexed_copyLanguage
+#print axioms Mcflwn.not_isWellNestedMCFL_copyLanguage
+#print axioms Mcflwn.isMCFLOfFanout_two_and_isEDT0L_and_isIndexed_and_not_isWellNestedMCFL_copyLanguage
+#print axioms Mcflwn.isWellNestedMCFL_ssubset_isMCFL_inter_isIndexed_letter
+#print axioms Mcflwn.isWellNestedMCFL_ssubset_isMCFL_inter_isIndexed
